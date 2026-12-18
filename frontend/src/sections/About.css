@@ -1,0 +1,116 @@
+.about__grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.95fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.about__story {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  height: 100%;
+}
+
+.about__story p {
+  color: var(--text-secondary);
+  font-size: 0.98rem;
+  line-height: 1.78;
+}
+
+.about__story strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.about__facts {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid rgba(167, 139, 250, 0.16);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.about__fact {
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgba(8, 13, 34, 0.7);
+  border: 1px solid rgba(167, 139, 250, 0.14);
+}
+
+.about__fact-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+.about__fact-value {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--accent-lavender);
+}
+
+.about__pillars {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.about__pillar {
+  padding: 22px 24px;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.about__pillar:hover {
+  transform: translateY(-3px);
+}
+
+.about__pillar-icon {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: rgba(124, 58, 237, 0.2);
+  border: 1px solid rgba(167, 139, 250, 0.34);
+  color: var(--accent-lavender);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about__pillar-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.about__pillar-desc {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+@media (max-width: 900px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .about__story {
+    padding: 24px;
+  }
+
+  .about__facts {
+    grid-template-columns: 1fr;
+  }
+}

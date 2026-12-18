@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#4f46e5" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#050816" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="80" y1="60" x2="320" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c4b5fd"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="suit" x1="120" y1="250" x2="280" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="400" fill="#070c22"/>
+  <circle cx="200" cy="185" r="185" fill="url(#glow)"/>
+
+  <!-- Subtle tech rings -->
+  <circle cx="200" cy="200" r="158" stroke="#8b5cf6" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <circle cx="200" cy="200" r="132" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1"/>
+
+  <!-- Stylized silhouette placeholder -->
+  <path d="M90 390C96 305 140 264 200 264C260 264 304 305 310 390H90Z" fill="url(#suit)" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="2"/>
+  <circle cx="200" cy="170" r="56" fill="#131c42" stroke="url(#accent)" stroke-width="2.5"/>
+
+  <!-- Monogram L -->
+  <text x="200" y="187" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="52" font-weight="800" fill="url(#accent)">L</text>
+
+  <!-- Subtle label -->
+  <rect x="130" y="318" width="140" height="30" rx="15" fill="#0b1128" fill-opacity="0.92" stroke="#8b5cf6" stroke-opacity="0.45"/>
+  <text x="200" y="338" text-anchor="middle" font-family="monospace" font-size="12" font-weight="600" fill="#e2e8f0" letter-spacing="1.5">FULL STACK DEV</text>
+</svg>

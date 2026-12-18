@@ -1,0 +1,138 @@
+.timeline {
+  position: relative;
+  max-width: 860px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-left: 16px;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 16px;
+  bottom: 16px;
+  left: 27px;
+  width: 2px;
+  background: linear-gradient(
+    180deg,
+    rgba(168, 85, 247, 0.75) 0%,
+    rgba(99, 102, 241, 0.45) 60%,
+    rgba(56, 189, 248, 0.25) 100%
+  );
+}
+
+.timeline__item {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.timeline__marker {
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  margin-top: 24px;
+  border-radius: 50%;
+  background: #0b1026;
+  border: 2px solid var(--accent-violet);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 18px rgba(168, 85, 247, 0.65);
+}
+
+.timeline__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-cyan);
+}
+
+.timeline__card {
+  flex: 1;
+  padding: 26px 28px;
+}
+
+.timeline__card:hover {
+  transform: translateX(4px);
+}
+
+.timeline__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.timeline__period {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--accent-lavender);
+  background: rgba(124, 58, 237, 0.16);
+  border: 1px solid rgba(167, 139, 250, 0.28);
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+
+.timeline__score {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  background: rgba(56, 189, 248, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.26);
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+
+.timeline__score strong {
+  color: #ffffff;
+}
+
+.timeline__institution {
+  font-size: 1.24rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.timeline__qualification {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--accent-lavender);
+  margin-bottom: 10px;
+}
+
+.timeline__details {
+  font-size: 0.93rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+}
+
+@media (max-width: 600px) {
+  .timeline {
+    padding-left: 4px;
+  }
+
+  .timeline::before {
+    left: 15px;
+  }
+
+  .timeline__item {
+    gap: 16px;
+  }
+
+  .timeline__card {
+    padding: 20px;
+  }
+}

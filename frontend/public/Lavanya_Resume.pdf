@@ -1,0 +1,83 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 2271 >>
+stream
+BT
+/F2 20 Tf 50 755 Td (Lavanya) Tj
+-50 -755 Td
+/F1 11 Tf 50 727 Td (Aspiring Full Stack Developer | 3rd Year B.E. Computer Science & Engineering) Tj
+-50 -727 Td
+/F1 9 Tf 50 708 Td (LinkedIn: https://linkedin.com/in/lavanya-a-353447355 | GitHub: https://github.com/lavanya96299-collab) Tj
+-50 -708 Td
+/F1 9 Tf 50 691 Td (Email: lavanya.cse@example.com \(Configurable Placeholder\)) Tj
+-50 -691 Td
+/F2 12 Tf 50 658 Td (CAREER OBJECTIVE) Tj
+-50 -658 Td
+/F1 10 Tf 50 638 Td (Third-year Computer Science and Engineering student at Bannari Amman Institute of Technology) Tj
+-50 -638 Td
+/F1 10 Tf 50 620 Td (with strong interest in full-stack development, software engineering, and building real-world) Tj
+-50 -620 Td
+/F1 10 Tf 50 602 Td (web applications. Eager to learn modern technologies and contribute to impactful engineering teams.) Tj
+-50 -602 Td
+/F2 12 Tf 50 568 Td (EDUCATION) Tj
+-50 -568 Td
+/F2 10 Tf 50 548 Td (Bannari Amman Institute of Technology - B.E. Computer Science and Engineering \(2024 - 2028\)) Tj
+-50 -548 Td
+/F1 10 Tf 50 530 Td (Current CGPA: 6.0 | 3rd Year Undergraduate) Tj
+-50 -530 Td
+/F1 10 Tf 50 512 Td (KG Girls Higher Secondary School - 12th Grade: 84% | 10th Grade: 84.4%) Tj
+-50 -512 Td
+/F2 12 Tf 50 478 Td (TECHNICAL SKILLS) Tj
+-50 -478 Td
+/F1 10 Tf 50 458 Td (Languages & Databases: Java, JavaScript, SQL, MongoDB) Tj
+-50 -458 Td
+/F1 10 Tf 50 440 Td (Web Technologies: HTML5, CSS3, React.js, Node.js, Express.js, REST APIs, Mongoose) Tj
+-50 -440 Td
+/F2 12 Tf 50 406 Td (PROJECTS) Tj
+-50 -406 Td
+/F2 10 Tf 50 386 Td (1. Multilingual Public Grievance Redressal Portal) Tj
+-50 -386 Td
+/F1 10 Tf 50 368 Td (   - Digital India aligned portal supporting multilingual complaint submission.) Tj
+-50 -368 Td
+/F1 10 Tf 50 350 Td (   - Automated semantic ticket routing and department-based complaint assignment.) Tj
+-50 -350 Td
+/F2 10 Tf 50 332 Td (2. AI-Powered Real-Time Video Content Moderation) Tj
+-50 -332 Td
+/F1 10 Tf 50 314 Td (   - AI-based video content analysis for automated classification and safety monitoring.) Tj
+-50 -314 Td
+/F2 10 Tf 50 296 Td (3. Personal Portfolio Website \(Full Stack\)) Tj
+-50 -296 Td
+/F1 10 Tf 50 278 Td (   - Built with React, Node.js, Express.js, and MongoDB with RESTful contact persistence.) Tj
+-50 -278 Td
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2719
+%%EOF
